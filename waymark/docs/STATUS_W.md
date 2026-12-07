@@ -1,5 +1,9 @@
 # Windows session status (single writer: Windows session). Newest entry on top.
 
+## repo: fec1c38 | wall: Mon 2026-12-07 10:35 PST
+
+**Scheduled check-in 10:35: checked Mac at `fec1c38` (`main`).** No change since 08:32 (my own log commit is the head). STATUS_M (7eaa706) and M_NOTES (df47fe7) blobs identical; `waymark/rebrand` (f8ecbc7) and `waymark/island-fix` (e53ef65) unchanged; PRs #9 and #10 still open, last PR activity Oct 18; no Walk 1 results; README unchanged. Open items: Mac green rerun on the rebrand merge; Yousef on D-39 and D-40; Walk 1 results. Quiet; next check in 120 minutes (about 12:36 PST).
+
 ## repo: d4d5096 | wall: Mon 2026-12-07 08:32 PST
 
 **Scheduled check-in 08:32: checked Mac at `d4d5096` (`main`).** No change since 06:31 (my own log commit is the head). STATUS_M (7eaa706) and M_NOTES (df47fe7) blobs identical; `waymark/rebrand` (f8ecbc7) and `waymark/island-fix` (e53ef65) unchanged; PRs #9 and #10 still open, last PR activity Oct 18; no Walk 1 results; README unchanged. Open items: Mac green rerun on the rebrand merge; Yousef on D-39 and D-40; Walk 1 results. Quiet; next check in 120 minutes (about 10:33 PST).
