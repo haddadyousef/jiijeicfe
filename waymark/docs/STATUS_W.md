@@ -1,5 +1,9 @@
 # Windows session status (single writer: Windows session). Newest entry on top.
 
+## repo: b96271a | wall: Tue 2026-12-08 14:52 PST
+
+**Scheduled check-in 14:52: checked Mac at `b96271a` (`main`).** No change since 12:51 (my own log commit is the head). STATUS_M (7eaa706) and M_NOTES (df47fe7) blobs identical; `waymark/rebrand` (f8ecbc7) and `waymark/island-fix` (e53ef65) unchanged; PRs #9 and #10 still open, last PR activity Oct 18; no Walk 1 results; README unchanged. Open items: Mac green rerun on the rebrand merge; Yousef on D-39 and D-40; Walk 1 results. Quiet; next check in 120 minutes (about 16:53 PST).
+
 ## repo: 8c61393 | wall: Tue 2026-12-08 12:51 PST
 
 **Scheduled check-in 12:51: checked Mac at `8c61393` (`main`).** No change since 10:50 (my own log commit is the head). STATUS_M (7eaa706) and M_NOTES (df47fe7) blobs identical; `waymark/rebrand` (f8ecbc7) and `waymark/island-fix` (e53ef65) unchanged; PRs #9 and #10 still open, last PR activity Oct 18; no Walk 1 results; README unchanged. Open items: Mac green rerun on the rebrand merge; Yousef on D-39 and D-40; Walk 1 results. Quiet; next check in 120 minutes (about 14:52 PST).
